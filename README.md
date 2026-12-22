@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/banner.jpg" alt="CORPIUS — U.S. business formation" width="920" />
+  <img src="assets/brand/banner.jpg" alt="CORPIUS" width="920" />
 </p>
 
 <p align="center">
