@@ -43,6 +43,21 @@ ABOUT.md         About Us and official-channel list
 BACKLINKS.md     Official public directory
 ```
 
+
+## Who we are
+
+CORPIUS is the U.S. business-formation product operated by AIR RISE INC. The live About page states that formation services have been offered since 2020.
+
+## Our goal
+
+Help people form and operate a U.S. company through the live CORPIUS site, and keep the public explanation of that service, contacts, and limits in the open.
+
+## Open to everyone
+
+These About pages are public and need no account. Formation orders happen on corpius.net. Support is support@corpius.net.
+
+Accessibility notes: [docs/accessibility.html](docs/accessibility.html) · [ACCESSIBILITY.md](ACCESSIBILITY.md)
+
 ## Security
 
 See [`SECURITY.md`](SECURITY.md). Report issues to `support@corpius.net`.

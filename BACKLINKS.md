@@ -26,6 +26,8 @@ GitHub home: [github.com/Lenin1937/corpius](https://github.com/Lenin1937/corpius
 | Sitemap | https://corpius.net/sitemap.xml |
 | llms.txt | https://corpius.net/llms.txt |
 
+| Accessibility pages | https://lenin1937.github.io/corpius/accessibility.html |
+
 ## Network
 
 | Destination | URL |
@@ -39,6 +41,9 @@ GitHub home: [github.com/Lenin1937/corpius](https://github.com/Lenin1937/corpius
 | REVOLD AI pack | https://github.com/Lenin1937/revold-ai |
 | Blog pack | https://github.com/Lenin1937/revold-blog |
 | PRWeb launch | https://www.prweb.com/releases/corpius-launches-as-an-ai-enabled-business-operations-platform-developed-by-air-rise-inc-and-supported-by-revold-ai-302719482.html |
+
+| Legal AI pack | https://github.com/Lenin1937/revold-legal-ai |
+| Legal AI Pages | https://lenin1937.github.io/revold-legal-ai/ |
 
 ## Contact
 

@@ -26,6 +26,17 @@ The live About page states that CORPIUS has offered formation services since 202
 
 The live About page says CORPIUS has offered U.S. formation services since 2020 and identifies AIR RISE INC as the publisher of corpius.net. A 2026 PRWeb release describes CORPIUS as an AI-enabled business operations platform developed by AIR RISE INC and supported by REVOLD AI. These Pages do not repeat unverified formation totals from marketing copy.
 
+
+## Our goal
+
+Help people form and operate a U.S. company through the live CORPIUS site, and keep the public explanation of that service, contacts, and limits in the open.
+
+## Open to everyone
+
+These About pages are public and need no account. Formation orders happen on corpius.net. Support is support@corpius.net.
+
+Accessibility: [ACCESSIBILITY.md](ACCESSIBILITY.md) · [https://lenin1937.github.io/corpius/accessibility.html](https://lenin1937.github.io/corpius/accessibility.html)
+
 ## Where to go next
 
 | If you want | Go here |
