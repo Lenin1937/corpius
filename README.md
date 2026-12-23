@@ -66,7 +66,7 @@ See [`SECURITY.md`](SECURITY.md). Report issues to `support@corpius.net`.
 ## License
 
 Documentation in this repository is released under the [MIT License](LICENSE).
-Brand assets in `assets/` remain © AIR RISE INC. Use them for attribution only. Do not rebrand them as your own product.
+Brand assets in `assets/` and the brand copies in `docs/assets/` remain © AIR RISE INC. Use them for attribution only. Do not rebrand them as your own product.
 
 ---
 
